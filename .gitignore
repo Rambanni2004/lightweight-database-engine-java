@@ -1,0 +1,9 @@
+target/
+out/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+data/*
+!data/.gitkeep
